@@ -66,3 +66,7 @@ Remove the Twitch plugin entry from the active taiHEN configuration, delete
 ```sh
 shasum -a 256 -c SHA256SUMS
 ```
+
+## Support
+
+❤️ If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
