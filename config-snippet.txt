@@ -1,0 +1,5 @@
+# Add these lines to ur0:tai/config.txt (or ux0:tai/config.txt if that is the file your taiHEN uses).
+# Each "*TITLEID" header starts a section; put the plugin path on the line below it. If a header
+# for that title already exists, just add the plugin line under it.
+*PCSE00788
+ur0:tai/vita-twitch-compat.suprx
